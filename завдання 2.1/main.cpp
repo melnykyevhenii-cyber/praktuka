@@ -5,12 +5,12 @@
 #include <iterator>
 #include <algorithm>
 
-// Підключаємо Windows API для керування кодуванням консолі
+
 #ifdef _WIN32
 #include <windows.h>
 #endif
 
-// Функція для створення тестових файлів
+
 void createTestFiles() {
     std::ofstream outFile("numbers.txt");
     if (outFile) {
@@ -71,7 +71,7 @@ void solveTask1_12() {
 
 // === Головне меню ===
 int main() {
-    // Налаштування UTF-8 кодування для Windows консолі
+    
 #ifdef _WIN32
     SetConsoleCP(65001);
     SetConsoleOutputCP(65001);
