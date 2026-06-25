@@ -1,0 +1,6 @@
+radar
+area
+test
+bomb
+window
+Anna
